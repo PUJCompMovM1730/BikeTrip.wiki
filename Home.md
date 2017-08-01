@@ -22,7 +22,7 @@ Estudiante de ingeniería de sistemas de 7 semestre.
 Realizando énfasis en construcción de software y sistemas de información. 
 Conocimientos en Java, C++, SQL, Python.
 ### _Entregables_
-![Diagrama Casos de uso](https://drive.google.com/open?id=0B6LWVIl_YngNZEh2VEVNV0hLTmc)
+![Diagrama Casos de uso](https://drive.google.com/file/d/0B6LWVIl_YngNZEh2VEVNV0hLTmc/view?usp=sharing)
 _Figura: Diagrama casos de uso_
 ![Diagrama de Clases](https://drive.google.com/open?id=0B6LWVIl_YngNQ21peE0tRldPbXc)
 _Figura: Diagrama casos de clases_
