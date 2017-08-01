@@ -47,5 +47,4 @@ Conocimientos en Java, C++, SQL, Python.
 </table>
 
 <h4>Entregables</h4>
-[https://drive.google.com/drive/folders/0B6LWVIl_YngNRnZsclN4S1ozSEU?usp=sharing]
-![](https://goo.gl/8Y4NTy)
+https://drive.google.com/drive/folders/0B6LWVIl_YngNRnZsclN4S1ozSEU?usp=sharing
