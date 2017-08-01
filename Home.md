@@ -1,4 +1,4 @@
-[![Imagen](https://goo.gl/8fuVvS)](foto)<h1>Grupo: RMC</h1>
+<h1>Grupo: RMC</h1>
 <h4>BikeTrip</h4>
 <table style="width:100%">
   <tr>
@@ -47,6 +47,4 @@ Conocimientos en Java, C++, SQL, Python.
 </table>
 
 <h4>Entregables</h4>
-![Imagen](https://goo.gl/8fuVvS)
-
-
+[https://goo.gl/8fuVvS](https://goo.gl/8fuVvS)
