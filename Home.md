@@ -48,3 +48,4 @@ Conocimientos en Java, C++, SQL, Python.
 
 <h4>Entregables</h4>
 [https://goo.gl/8fuVvS](https://goo.gl/8fuVvS)
+![](https://goo.gl/8Y4NTy)
