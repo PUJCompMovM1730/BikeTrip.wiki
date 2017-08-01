@@ -47,4 +47,6 @@ Conocimientos en Java, C++, SQL, Python.
 </table>
 
 <h4>Entregables</h4>
+![Imagen](https://goo.gl/8fuVvS)
+
 
