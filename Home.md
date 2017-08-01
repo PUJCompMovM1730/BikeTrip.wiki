@@ -47,11 +47,4 @@ Conocimientos en Java, C++, SQL, Python.
 </table>
 
 <h4>Entregables</h4>
-![Diagrama Casos de uso](https://drive.google.com/file/d/0B6LWVIl_YngNZEh2VEVNV0hLTmc/view?usp=sharing)
-_Figura: Diagrama casos de uso_
-![Diagrama de Clases](https://drive.google.com/open?id=0B6LWVIl_YngNQ21peE0tRldPbXc)
-_Figura: Diagrama casos de clases_
-[https://docs.google.com/presentation/d/1AH6U5dFQP4l0f8aW5CRgpaH9hfGgURrEjjjeuEOHzM8/edit#slide=id.p](Presentación)
-_Enlace: Presentación_
-
 
