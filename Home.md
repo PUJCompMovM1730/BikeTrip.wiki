@@ -1,4 +1,4 @@
-<h6>Grupo: RMC</h6>
+<h1>Grupo: RMC</h1>
 <h4>BikeTrip</h4>
 <table style="width:100%">
   <tr>
@@ -13,7 +13,7 @@ Realizando énfasis en construcción de software.
 </td> 
   </tr>
 <tr>
-    <td>María Camila Beltrán:</td>
+    <td>María Camila Beltrán</td>
     <td>
 Estudiante de ingeniería de sistemas de 7 semestre.
 Realizando énfasis en construcción de software y sistemas de información. 
@@ -29,7 +29,7 @@ Conocimientos en C/C++, Java, SQL y C#.
 </td> 
   </tr>
 <tr>
-    <td>Cristian Lozano Espitia:</td>
+    <td>Cristian Lozano Espitia</td>
     <td>
 Estudiante de ingeniería de sistemas de 8 semestre e ingeniería electrónica 9 semestre.
 Conocimientos en java, c/c++, python, pascal.
