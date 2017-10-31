@@ -2,11 +2,11 @@
 <h4>BikeTrip</h4>
 <table style="width:100%">
   <tr>
+    <th>Fotos</th>
     <th>Nombre</th>
     <th>Experiencias</th> 
   </tr>
   <tr>
-
     <td>Magda Mejía</td>
     <td>Estudiante de ingeniería de sistemas de 8 semestre.  <br>
 Conocimientos en .NET, java, PHP, C++, y SQL. <br>
@@ -14,7 +14,7 @@ Realizando énfasis en construcción de software.
 </td> 
   </tr>
 <tr>
-![]([img=https://k60.kn3.net/4/6/0/1/8/D/617.jpg])
+    <td> ![](https://k60.kn3.net/4/6/0/1/8/D/617.jpg)</td>
     <td>María Camila Beltrán</td>
     <td>
 Estudiante de ingeniería de sistemas de 7 semestre.
