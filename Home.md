@@ -7,6 +7,7 @@
     <th>Experiencias</th> 
   </tr>
   <tr>
+    <td> <a href="https://ibb.co/nwkj2b"><img src="https://thumb.ibb.co/nwkj2b/magda.jpg" alt="magda" border="0"></a> </td>
     <td>Magda Mejía</td>
     <td>Estudiante de ingeniería de sistemas de 8 semestre.  <br>
 Conocimientos en .NET, java, PHP, C++, y SQL. <br>
@@ -32,6 +33,7 @@ Conocimientos en C/C++, Java, SQL y C#.
 </td> 
   </tr>
 <tr>
+    <td> <a href="https://ibb.co/hB1P2b"><img src="https://thumb.ibb.co/hB1P2b/cristian.jpg" alt="cristian" border="0"></a></td>
     <td>Cristian Lozano Espitia</td>
     <td>
 Estudiante de ingeniería de sistemas de 8 semestre e ingeniería electrónica 9 semestre.
