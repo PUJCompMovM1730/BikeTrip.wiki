@@ -14,7 +14,7 @@ Realizando énfasis en construcción de software.
 </td> 
   </tr>
 <tr>
-    <td> ![](https://k60.kn3.net/4/6/0/1/8/D/617.jpg)</td>
+    <td> <a href="https://ibb.co/b88nNb"><img src="https://thumb.ibb.co/b88nNb/cami.jpg" alt="cami" border="0"></a> </td>
     <td>María Camila Beltrán</td>
     <td>
 Estudiante de ingeniería de sistemas de 7 semestre.
@@ -23,6 +23,7 @@ Conocimientos en C++, Java, Python, SQL, y HTML.
 </td> 
   </tr>
 <tr>
+    <td> <a href="https://ibb.co/bs9SNb"><img src="https://thumb.ibb.co/bs9SNb/ricardo.jpg" alt="ricardo" border="0"></a> </td>
     <td>David Ricardo Bernal</td>
     <td> 
 Estudiante de octavo semestre de Ingeniería de sistemas.
@@ -39,6 +40,7 @@ Realizando énfasis en construcción de software.
 </td> 
   </tr>
 <tr>
+    <td> <a href="https://ibb.co/b7jSNb"><img src="https://thumb.ibb.co/b7jSNb/carlos.jpg" alt="carlos" border="0"></a></td>
     <td>Carlos Andrés Rodríguez Torres</td>
     <td>
 Estudiante de ingeniería de sistemas de 7 semestre.
@@ -47,6 +49,3 @@ Conocimientos en Java, C++, SQL, Python.
 </td> 
   </tr>
 </table>
-
-<h4>Entregables</h4>
-https://goo.gl/fRgceW
